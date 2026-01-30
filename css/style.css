@@ -1,0 +1,111 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Blue-100: hsl(225, 100%, 94%);
+  --Blue-700: hsl(245, 75%, 52%);
+  --Blue-50: hsl(225, 100%, 98%);
+  --Gray-600: hsl(224, 23%, 55%);
+  --Blue-950: hsl(223, 47%, 23%);
+}
+body {
+  font-family: "Red Hat Display", sans-serif;
+  background-color: var(--Blue-100);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container .card {
+  width: 400px;
+  height: 600px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+@media (max-width: 767px) {
+  .container .card {
+    margin-top: 50%;
+    margin-bottom: 0;
+  }
+}
+.container .card .image img {
+  max-width: 100%;
+}
+
+.container .card .summary {
+  padding: 40px;
+  text-align: center;
+}
+
+.container .card .summary h1 {
+  font-weight: bold;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.container .card .summary P {
+  font-size: 16px;
+}
+
+.container .card .plan {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--Blue-50);
+  width: 350px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: -20px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+}
+
+.container .card .plan .anual {
+  display: flex;
+  align-items: center;
+}
+.container .card .plan .anual img {
+  margin-right: 10px;
+}
+
+.container .card .plan .anual div p {
+  color: var(--Gray-600);
+  font-size: 15px;
+}
+.container .card button {
+  padding: 15px 100px;
+  border-radius: 8px;
+  box-shadow: 0 0px 19px hsla(245, 81%, 55%, 0.626);
+  border: none;
+  background-color: var(--Blue-700);
+  font-weight: bold;
+  color: white;
+  outline: none;
+  font-size: 16px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  margin-bottom: 20px;
+}
+.container .card button:hover {
+  background-color: var(--Blue-950);
+}
+.container .card .order {
+  text-align: center;
+  display: block;
+  text-decoration: none;
+  font-weight: bold;
+  color: var(--Gray-600);
+}
+.container .card .order:hover {
+  color: var(--Blue-950);
+}
